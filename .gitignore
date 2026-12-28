@@ -1,0 +1,10 @@
+﻿# ESP-IDF build artifacts
+smart_desk_buddy/build/
+smart_desk_buddy/managed_components/
+smart_desk_buddy/dependencies.lock
+*.old
+
+# Secrets (never commit API keys or Wi-Fi creds)
+.env
+*secrets*.h
+*secrets*.hpp
